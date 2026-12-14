@@ -118,7 +118,7 @@ export default function StackScene() {
                     <span aria-hidden className="stack-row-dot ml-auto size-2 rounded-full" />
                   </div>
                   <div className="stack-row-body">
-                    <ul className="flex flex-wrap gap-1.5 lg:gap-2">
+                    <ul className="flex flex-wrap items-start gap-1.5 lg:gap-2">
                       {g.items.map(item => (
                         <li
                           key={item}

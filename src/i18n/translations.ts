@@ -116,6 +116,7 @@ const pt = {
       { tag: 'Automação', desc: 'Fluxos automatizados, integrações entre sistemas e otimização de processos repetitivos.' },
       { tag: 'Front-end', desc: 'Interfaces modernas em React e Vue, com animações sob medida e foco em usabilidade.' },
       { tag: 'Back-end', desc: 'APIs escaláveis em Laravel e Node, com banco de dados e cache para alta performance.' },
+      { tag: 'Infraestrutura Microsoft', desc: 'Active Directory (usuários, grupos, GPO), Windows Server com IIS e automação de rotinas em PowerShell.' },
     ],
     thinkTitle: 'Como penso',
     principles: [
@@ -151,6 +152,7 @@ const pt = {
           'Responsável pelo desenvolvimento do sistema principal da empresa, desde a arquitetura até as entregas em produção.',
           'Desenvolvimento de aplicativos integrados ao sistema, conectando operações, clientes e parceiros em uma mesma plataforma.',
           'Responsabilidade técnica pela evolução do produto, definição de padrões de código e integração de novas funcionalidades.',
+          'Administração de ambiente Microsoft: Active Directory, Windows Server e PowerShell.',
         ],
       },
       {
@@ -170,6 +172,7 @@ const pt = {
           'Desenvolvimento de sistemas internos e integrações entre plataformas do grupo.',
           'Manutenção e evolução de aplicações em produção, com foco em estabilidade e performance.',
           'Colaboração direta com áreas operacionais para entender requisitos e propor melhorias.',
+          'Administração de ambiente Microsoft: Active Directory, Windows Server e PowerShell.',
         ],
       },
       {
@@ -410,6 +413,7 @@ const en: Dict = {
       { tag: 'Automation', desc: 'Automated flows, integrations between systems and optimization of repetitive processes.' },
       { tag: 'Front-end', desc: 'Modern interfaces in React and Vue, with custom animations and a focus on usability.' },
       { tag: 'Back-end', desc: 'Scalable APIs in Laravel and Node, with database and cache for high performance.' },
+      { tag: 'Microsoft infrastructure', desc: 'Active Directory (users, groups, GPO), Windows Server with IIS and routine automation in PowerShell.' },
     ],
     thinkTitle: 'How I think',
     principles: [
@@ -444,6 +448,7 @@ const en: Dict = {
           "Responsible for developing the company's main system, from architecture to production releases.",
           'Development of apps integrated with the system, connecting operations, clients and partners on a single platform.',
           'Technical ownership of the product evolution, defining code standards and integrating new features.',
+          'Administration of the Microsoft environment: Active Directory, Windows Server and PowerShell.',
         ],
       },
       {
@@ -463,6 +468,7 @@ const en: Dict = {
           "Built internal systems and integrations between the group's platforms.",
           'Maintained and evolved production applications, focused on stability and performance.',
           'Worked directly with operational teams to understand requirements and propose improvements.',
+          'Administration of the Microsoft environment: Active Directory, Windows Server and PowerShell.',
         ],
       },
       {
@@ -700,6 +706,7 @@ const es: Dict = {
       { tag: 'Automatización', desc: 'Flujos automatizados, integraciones entre sistemas y optimización de procesos repetitivos.' },
       { tag: 'Front-end', desc: 'Interfaces modernas en React y Vue, con animaciones a medida y foco en la usabilidad.' },
       { tag: 'Back-end', desc: 'APIs escalables en Laravel y Node, con base de datos y caché para alto rendimiento.' },
+      { tag: 'Infraestructura Microsoft', desc: 'Active Directory (usuarios, grupos, GPO), Windows Server con IIS y automatización de rutinas en PowerShell.' },
     ],
     thinkTitle: 'Cómo pienso',
     principles: [
@@ -734,6 +741,7 @@ const es: Dict = {
           'Responsable del desarrollo del sistema principal de la empresa, desde la arquitectura hasta las entregas en producción.',
           'Desarrollo de aplicaciones integradas al sistema, conectando operaciones, clientes y socios en una misma plataforma.',
           'Responsabilidad técnica en la evolución del producto, definición de estándares de código e integración de nuevas funcionalidades.',
+          'Administración de entorno Microsoft: Active Directory, Windows Server y PowerShell.',
         ],
       },
       {
@@ -753,6 +761,7 @@ const es: Dict = {
           'Desarrollo de sistemas internos e integraciones entre plataformas del grupo.',
           'Mantenimiento y evolución de aplicaciones en producción, con foco en estabilidad y rendimiento.',
           'Colaboración directa con áreas operativas para entender requisitos y proponer mejoras.',
+          'Administración de entorno Microsoft: Active Directory, Windows Server y PowerShell.',
         ],
       },
       {
